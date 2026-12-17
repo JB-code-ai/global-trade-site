@@ -61,5 +61,18 @@
       "source": "/media/v/:path*",
       "destination": "https://saxcxlitkcxieywsgtte.supabase.co/storage/v1/object/public/gcm-videos/:path*"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "global.collection.wtng.online"
+        }
+      ],
+      "destination": "/collection/",
+      "permanent": false
+    }
   ]
 }
